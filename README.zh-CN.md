@@ -1,6 +1,6 @@
 <p align="center"><img src="https://github.com/IcedWatermelonJuice/IcedWatermelonJuice/blob/main/FocusLab_Logo.png?raw=true" alt="FocusLab" width="360"></p>
 
-# 📢 LLM-MoPE_OSR（即将发布）
+# 📢 LLM-MoPE（即将发布）
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
 <p align="center">
