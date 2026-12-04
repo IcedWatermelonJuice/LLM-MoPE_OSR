@@ -44,6 +44,6 @@ The reference environment uses Linux x86_64, Python 3.12, and a BF16-capable NVI
 ### Related links
 
 - [Academic homepage](https://my.xulai.work)
-- [Code archive](https://cloud.xulai.work/Repo)
+- [Code Hub](https://cloud.xulai.work/Repo)
+- [Dataset Hub](https://cloud.xulai.work/Datasets)
 - [FocusLab projects](https://github.com/focuslabcode/Code)
-- [Dataset archive](https://cloud.xulai.work/Datasets)
